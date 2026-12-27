@@ -22,7 +22,7 @@ class KlickApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return UiApp(
-      title: 'Klick',
+      title: 'Shutter',
       home: CameraScreen(camera: camera, settings: settings),
     );
   }

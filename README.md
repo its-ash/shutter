@@ -1,8 +1,8 @@
-# Klick
+# Shutter
 
 A fully automatic camera that shoots RAW bursts and merges them into one clean photo.
 
-**[Website](https://klick.itsash.in)** · **[Download APK](https://github.com/its-ash/klick/releases/latest/download/klick.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
+**[Website](https://shutter.itsash.in)** · **[Download APK](https://github.com/its-ash/shutter/releases/latest/download/shutter.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
 
 ## Features
 
@@ -17,8 +17,8 @@ A fully automatic camera that shoots RAW bursts and merges them into one clean p
 
 ## Install
 
-- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Klick from it.
-- **APK**: download the [latest APK](https://github.com/its-ash/klick/releases/latest/download/klick.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
+- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Shutter from it.
+- **APK**: download the [latest APK](https://github.com/its-ash/shutter/releases/latest/download/shutter.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
 
 Requires Android 10 (API 29). RAW capture needs a back camera that exposes RAW to apps; phones without it use a full-resolution YUV burst through the same engine.
 
@@ -39,7 +39,7 @@ The engine `.so` files are built into `android/app/src/main/jniLibs/` by `make b
 
 `make deploy` follows the Ash Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `klick.apk`. Ash Store and the website pick up the new
+a GitHub release with `shutter.apk`. Ash Store and the website pick up the new
 version from that release.
 
 ## Project layout

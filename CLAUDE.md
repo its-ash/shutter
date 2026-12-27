@@ -1,4 +1,4 @@
-# Klick (package: klick / com.itsash.klick)
+# Shutter (package: klick / com.itsash.klick)
 
 Fully automatic camera. On shutter it captures a burst of RAW_SENSOR frames (YUV_420_888 when the
 back camera has no RAW), chosen automatically from the scene, and a native Rust engine merges them
@@ -47,7 +47,7 @@ into one JPEG. The Flutter UI is a viewfinder, a gallery with before/after, and 
      optimized Huffman tables. `pipeline.rs` composes the stages; every stage is a pure function
      over plain buffers with host unit tests.
 4. **Save** (`PhotoProcessor.kt`): EXIF (with sRGB color space & active look) via
-   `androidx.exifinterface`, MediaStore `Pictures/Klick`, optional DNG of the reference frame
+   `androidx.exifinterface`, MediaStore `Pictures/Shutter`, optional DNG of the reference frame
    (`DngCreator`), a half-size render of the reference frame in `files/refs/` for before/after.
 
 Metadata passes as one float array: layout in `rust/src/meta.rs`, built by `EngineMeta.kt`.
@@ -84,9 +84,9 @@ Metadata passes as one float array: layout in `rust/src/meta.rs`, built by `Engi
 
 ## Release (Ash Store)
 
-- `store.json` (id `klick`, repo its-ash/klick), `store.mk`, `index.html` + `CNAME`
-  (`klick.itsash.in`). See `../ash-store/store-kit/STORE.md`.
+- `store.json` (id `klick`, repo its-ash/shutter), `store.mk`, `index.html` + `CNAME`
+  (`shutter.itsash.in`). See `../ash-store/store-kit/STORE.md`.
 - `make deploy` = bump version -> build -> commit, tag `vX.Y.Z`, push -> GitHub release with
-  `klick.apk` -> topics, homepage, Pages. Never create releases, tags or asset names by hand.
+  `shutter.apk` -> topics, homepage, Pages. Never create releases, tags or asset names by hand.
 - Do not edit `store.mk` here. Edit `../ash-store/store-kit/store.mk`, then run
   `make store-sync` at the workspace root.
